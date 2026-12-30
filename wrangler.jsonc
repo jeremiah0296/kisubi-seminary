@@ -1,0 +1,20 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "kisubi-seminary",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-29",
+
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/*"]
+  },
+
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "kisubi-admissions",
+      "database_id": "94eea30f-9846-45e9-852f-bc520c350e3d"
+    }
+  ]
+}

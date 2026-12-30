@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Applications | Kisubi Admin</title>
+    <link rel="stylesheet" href="admin.css">
+</head>
+
+<body>
+    <header class="topbar"><a class="brand" href="index.html">KISUBI ADMIN</a>
+        <nav><a href="index.html">Dashboard</a><button id="logout">Sign out</button></nav>
+    </header>
+    <main class="wrap"><a href="index.html">← Dashboard</a>
+        <h1>Student applications</h1>
+        <div class="toolbar"><input id="search" placeholder="Search name, reference or phone"><select id="status">
+                <option value="">All statuses</option>
+                <option>New</option>
+                <option>Under review</option>
+                <option>Accepted</option>
+                <option>Waitlisted</option>
+                <option>Not accepted</option>
+            </select><button id="refresh">Search</button></div>
+        <div class="table-wrap">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Reference</th>
+                        <th>Applicant</th>
+                        <th>Class</th>
+                        <th>Submitted</th>
+                        <th>Telephone</th>
+                        <th>Status</th>
+                        <th></th>
+                    </tr>
+                </thead>
+                <tbody id="rows">
+                    <tr>
+                        <td colspan="7">Loading…</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        <p id="message" role="status"></p>
+        <section id="detail" class="panel hidden"></section>
+    </main>
+    <script src="applications.js" defer></script>
+</body>
+
+</html>
